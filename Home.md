@@ -16,6 +16,7 @@ However, there're a lot of ideas and _moon shots_ we're thinking about while dev
 
 ### 👩‍💻 Editor improvements
 
+* [Evaluate Monaco Editor](https://microsoft.github.io/monaco-editor/) ([Monaco GitHub](https://github.com/Microsoft/monaco-editor))
 * [Language Server Protocol](https://langserver.org) (LSP) support
     * Features: [Code completion](https://microsoft.github.io/language-server-protocol/specification#textDocument_completion), [hover information](https://microsoft.github.io/language-server-protocol/specification#textDocument_hover), [rename refactor](https://microsoft.github.io/language-server-protocol/specification#textDocument_rename)…
     * [Brief intro to LSP](https://www.slideshare.net/mikaelbarbero/language-server-protocol-why-the-hype)
@@ -38,4 +39,7 @@ However, there're a lot of ideas and _moon shots_ we're thinking about while dev
 * Open a session file for replay. A player will let you to navigate through the session
 * While exporting a file, create a torrent file (and push to some trackers?)
 
+## 💡 Inspiration
+
+* [CodeHelper](https://codehelper.com/)
 
